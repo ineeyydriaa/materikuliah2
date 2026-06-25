@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Materi 4: JavaScript Dasar</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+ 
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"><i class="bi bi-mortarboard-fill me-2"></i>Sistem Informasi Kuliah</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+              data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" 
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link text-white active" href="index.html"><i class="bi bi-house-door me-2"></i>Home</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="indexlistmk.html"><i class="bi bi-book me-2"></i>List MK</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="profildosen.html"><i class="bi bi-person-badge me-2"></i>Profil Dosen</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="tentang.html"><i class="bi bi-envelope me-2"></i>tentang</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<div class="container my-5">
+    <h2 class="text-center mb-4">Materi 4: JavaScript Dasar</h2>
+    <p class="text-center">Logika pemrograman dasar dengan JavaScript</p>
+    <!-- Pertemuan 1 -->
+    <div class="card mb-3">
+      <div class="card-header bg-primary text-white">
+        Pertemuan 1: Pengenalan JavaScript
+      </div>
+      <div class="card-body">
+        <p>JavaScript adalah bahasa pemrograman untuk membuat web lebih interaktif.</p>
+        <pre><code>
+// Menampilkan pesan di console
+console.log("Halo, dunia!");
+
+// Menampilkan pesan di halaman
+document.write("Selamat datang di JavaScript!");
+        </code></pre>
+      </div>
+    </div>
+
+    <!-- Pertemuan 2 -->
+    <div class="card mb-3">
+      <div class="card-header bg-success text-white">
+        Pertemuan 2: Variabel dan Tipe Data
+      </div>
+      <div class="card-body">
+        <p>Variabel digunakan untuk menyimpan data.</p>
+        <pre><code>
+let nama = "Chelsylia";
+let umur = 20;
+let aktif = true;
+
+console.log(nama, umur, aktif);
+        </code></pre>
+      </div>
+    </div>
+
+    <!-- Pertemuan 3 -->
+    <div class="card mb-3">
+      <div class="card-header bg-warning text-dark">
+        Pertemuan 3: Operator dan Percabangan
+      </div>
+      <div class="card-body">
+        <p>Operator digunakan untuk operasi logika dan matematika.</p>
+        <pre><code>
+let nilai = 75;
+
+if (nilai >= 70) {
+  console.log("Lulus");
+} else {
+  console.log("Tidak Lulus");
+}
+        </code></pre>
+      </div>
+    </div>
+
+    <!-- Pertemuan 4 -->
+    <div class="card mb-3">
+      <div class="card-header bg-info text-dark">
+        Pertemuan 4: Perulangan
+      </div>
+      <div class="card-body">
+        <p>Perulangan digunakan untuk mengulang perintah.</p>
+        <pre><code>
+for (let i = 1; i <= 5; i++) {
+  console.log("Angka ke-" + i);
+}
+        </code></pre>
+      </div>
+    </div>
+
+    <!-- Pertemuan 5 -->
+    <div class="card mb-3">
+      <div class="card-header bg-danger text-white">
+        Pertemuan 5: Fungsi
+      </div>
+      <div class="card-body">
+        <p>Fungsi digunakan untuk mengelompokkan kode agar lebih terstruktur.</p>
+        <pre><code>
+function sapa(nama) {
+  return "Halo, " + nama + "!";
+}
+
+console.log(sapa("Chelsylia"));
+        </code></pre>
+      </div>
+    </div>
+  </div>
+  <!-- Footer  -->
+<footer class="bg-dark text-white mt-5 py-4">
+  <div class="container">
+    <div class="row">
+      <div class="col text-center">
+        <p class="mb-0">
+          <i class="bi bi-c-circle me-2"></i>2026 Sistem Informasi Materi Kuliah | ITP
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
